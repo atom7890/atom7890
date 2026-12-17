@@ -75,16 +75,16 @@
 <div align="center">
 
 <a href="https://github.com/atom7890?tab=repositories">
-  <img height="170" src="https://vercel-github-readme-stats-xi.vercel.app/api?username=atom7890&show_icons=true&disable_animations=true&hide_title=false&border_radius=12&border_color=0d1117&bg_color=151b23&hide=contribs&text_color=e4e4e4&title_color=ffffff&icon_color=ffffff&ring_color=ffffff&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=atom7890&show_icons=true&disable_animations=true&hide_title=false&border_radius=12&border_color=0d1117&bg_color=151b23&hide=contribs&text_color=e4e4e4&title_color=ffffff&icon_color=ffffff&ring_color=ffffff&include_all_commits=true" />
 </a>
 <a href="https://github.com/atom7890?tab=repositories">
-  <img height="170" src="https://vercel-github-readme-stats-xi.vercel.app/api/top-langs/?username=atom7890&layout=compact&border_radius=12&border_color=0d1117&bg_color=151b23&text_color=e4e4e4&title_color=ffffff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atom7890&layout=compact&border_radius=12&border_color=0d1117&bg_color=151b23&text_color=e4e4e4&title_color=ffffff" />
 </a>
 
 <br/>
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=atom7890&theme=dark&background=151b23&border=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=e4e4e4&currStreakNum=ffffff&sideNums=ffffff&dates=9da5ae&border_radius=12" />
+<img src="https://streak-stats.demolab.com/?user=atom7890&theme=dark&background=151b23&border=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=e4e4e4&currStreakNum=ffffff&sideNums=ffffff&dates=9da5ae&border_radius=12" />
 
 </div>
 
