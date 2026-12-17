@@ -75,7 +75,7 @@
 <div align="center">
 
 <a href="https://github.com/atom7890?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=atom7890&show_icons=true&disable_animations=true&hide_title=false&border_radius=12&border_color=0d1117&bg_color=151b23&hide=contribs&text_color=e4e4e4&title_color=ffffff&icon_color=ffffff&ring_color=ffffff&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=atom7890&show_icons=true&disable_animations=true&hide_title=false&border_radius=12&border_color=0d1117&bg_color=151b23&hide=contribs&text_color=e4e4e4&title_color=ffffff&icon_color=ffffff&ring_color=ffffff" />
 </a>
 <a href="https://github.com/atom7890?tab=repositories">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atom7890&layout=compact&border_radius=12&border_color=0d1117&bg_color=151b23&text_color=e4e4e4&title_color=ffffff" />
