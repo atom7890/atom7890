@@ -20,6 +20,19 @@
 <img src="https://img.shields.io/badge/Linux%20Kernel-6.1-black?style=for-the-badge&logo=linux" />
 <img src="https://img.shields.io/badge/SoC-SM6375-black?style=for-the-badge&logo=qualcomm" />
 
+<br/>
+<br/>
+
+<a href="https://t.me/IM_ATOM7890">
+  <img src="https://img.shields.io/badge/Telegram-Profile-black?style=for-the-badge&logo=telegram" />
+</a>
+<a href="https://t.me/xiaomi_spring_updates">
+  <img src="https://img.shields.io/badge/ROM%20Updates-Channel-black?style=for-the-badge&logo=telegram" />
+</a>
+<a href="https://t.me/xiaomi_spring_support">
+  <img src="https://img.shields.io/badge/Support-Group-black?style=for-the-badge&logo=telegram" />
+</a>
+
 </div>
 
 <br/>
