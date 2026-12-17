@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" />
-
 <a href="https://github.com/atom7890">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E4E4E4&center=true&vCenter=true&width=520&lines=Bringing+up+kernels+on+Redmi+15+5G;Fixing+touch%2C+audio+and+sensors;Building+Infinity+X%2C+Evolution+X%2C+Resurrection+Remix+and+PenguinOS;Reading+logs+so+you+don't+have+to" />
 </a>
