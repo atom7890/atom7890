@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,100:2d333b&text=Atom&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Android%20kernel%20%26%20ROM%20tinkerer&descColor=c9d1d9&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="assets/banner.svg" width="100%" />
 
 <a href="https://github.com/atom7890">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E4E4E4&center=true&vCenter=true&width=520&lines=Bringing+up+kernels+on+Redmi+15+5G;Fixing+touch%2C+audio+and+sensors;Building+Infinity+X%2C+Evolution+X%2C+Resurrection+Remix+and+PenguinOS;Reading+logs+so+you+don't+have+to" />
@@ -74,12 +74,8 @@
 
 <div align="center">
 
-<a href="https://github.com/atom7890?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=atom7890&show_icons=true&disable_animations=true&hide_title=false&border_radius=12&border_color=0d1117&bg_color=151b23&hide=contribs&text_color=e4e4e4&title_color=ffffff&icon_color=ffffff&ring_color=ffffff" />
-</a>
-<a href="https://github.com/atom7890?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atom7890&layout=compact&border_radius=12&border_color=0d1117&bg_color=151b23&text_color=e4e4e4&title_color=ffffff" />
-</a>
+<img src="https://img.shields.io/github/followers/atom7890?style=for-the-badge&logo=github&color=151b23&labelColor=000000" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fatom7890&query=%24.public_repos&label=Repos&style=for-the-badge&logo=github&color=151b23&labelColor=000000" />
 
 <br/>
 <br/>
@@ -88,4 +84,3 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2d333b,100:0d1117&section=footer" width="100%" />
